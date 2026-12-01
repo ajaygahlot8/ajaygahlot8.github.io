@@ -5,6 +5,7 @@ export const me = {
   email: 'ajay.gahlot.08@gmail.com',
   linkedin: 'https://www.linkedin.com/in/ajaygahlot',
   github: 'https://github.com/ajaygahlot8',
+  calendly: 'https://calendly.com/ajaysingh-em/30',
 };
 
 export type Post = CollectionEntry<'blog'>;
